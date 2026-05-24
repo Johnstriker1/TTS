@@ -1,0 +1,21 @@
+{
+  "name": "human-voice-studio",
+  "version": "1.0.0",
+  "description": "Full-stack text-to-speech studio with multilingual controls, voice profiles, SSML, and clone workflow hooks.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "voice-clone",
+    "ssml"
+  ],
+  "author": "",
+  "license": "MIT"
+}
